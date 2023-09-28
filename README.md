@@ -15,6 +15,6 @@ Remember that you are encouraged to help each other as well!
 ## Miscellaneous tips
  - [Your missing semester](https://missing.csail.mit.edu/):
 This is a great resource to provide some high level guidance on better using a wide range of tools. For example, shell scripts, command line tools, git, debugging, and profiling. 
- - [Stuff Everyone Knows Except You](https://www.hackreactor.com/blog/laurie-voss-cto-of-npm-gives-engineering-fundamentals-talk): 
+ - Stuff Everyone Knows Except You: Great talk by Laurie Voss: ([pt1](https://www.youtube.com/watch?v=JIJZnF_L5KI), [pt2](https://www.youtube.com/watch?v=4H8VTCSbYQg))
 This is a great talk covering a wide range of topics. It packs in loads of technical tips and life advice. 
  - See also the [FAQ](FAQ.md) for more info!
