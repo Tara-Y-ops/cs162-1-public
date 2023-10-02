@@ -85,3 +85,5 @@ later in the course.
 Commit your answers to a README.md file in the repo. They don't have to be extensive
 written answers, just enough to prompt you into giving a complete verbal answer
 if you are called on.
+
+**Please commit your work to your PCW repo and push it to github before class!**

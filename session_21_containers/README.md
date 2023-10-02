@@ -101,3 +101,5 @@ Read up on environment variables, and how Python accesses these variables. A gre
 Change the code such that the configuration information for the
 SQLALCHEMY_DATABASE_URI is given by an environment variable. What sort of
 benefit might this entail?
+
+**Please commit your work to your PCW repo and push it to github before class!**

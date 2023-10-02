@@ -200,3 +200,5 @@ $ sudo python3 runserver.py
 
 In production the ssl security layer is usually handled separately by a reverse
 proxy server like nginx or Apache.
+
+**Please commit your work to your PCW repo and push it to github before class!**

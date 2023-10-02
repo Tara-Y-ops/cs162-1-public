@@ -225,3 +225,5 @@ Find out what a WSGI server is, and why it is recommended that we use one in
 production. Now go ahead and change things so that we are using a WSGI server.
 
 The following [page](https://smirnov-am.github.io/running-flask-in-production-with-docker/) is useful!
+
+**Please commit your work to your PCW repo and push it to github before class!**
