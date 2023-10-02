@@ -91,7 +91,7 @@ You can write a single program which does all of these things, or you can write
 several programs, one for each task. Use the requests library, so that it is easier
 for everyone to read each other's code.
 
-### 4. Public APIs
+### 4. (Optional) Public APIs
 
 Browse the following repo:
 https://github.com/public-apis/public-apis
@@ -99,3 +99,5 @@ https://github.com/public-apis/public-apis
 1. Find an interesting or whimsical API
 2. Write some simple Python code to query the API
 3. Bring the code to class!
+
+**Please commit your work to your PCW repo and push it to github before class!**
