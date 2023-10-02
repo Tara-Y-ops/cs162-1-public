@@ -55,3 +55,5 @@ CSS is something that is not a part of this course, so use tooling to help you w
 
 Please read the [web assignment](../assignments/web_application.md) and come to class with any
 questions that you have.
+
+**Please commit your work to your PCW repo and push it to github before class!**

@@ -51,3 +51,5 @@ As a solution, GitHub allows encrypted secrets, which goes a long way to
 securing your deployment pipeline. Read up on:
 https://docs.github.com/en/actions/reference/encrypted-secrets
 And be able to describe how this works.
+
+**Please commit your work to your PCW repo and push it to github before class!**

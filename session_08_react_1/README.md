@@ -87,3 +87,5 @@ lines of code that you found confusing.
 
 (It's even better if you initially found it confusing, but
 now understand it! Bring those to class and help teach others!)
+
+**Please commit your work to your PCW repo and push it to github before class!**
