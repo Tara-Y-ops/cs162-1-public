@@ -24,7 +24,7 @@ to hide and show the sub-items of any item.
 
 ## Submission
 
-1. Your primary submission must be a PDF listing of your Python code. This will allow your grader to attach feedback to the code in the PDF. Please do not put any CSS / HTML files in the pdf. Only include the README, and Flask / React code.
+1. Your primary submission must be a pdf listing of the code you have written. This will allow your grader to attach feedback to the code in the PDF. Please do not put any CSS / HTML files in the pdf. Only include the README, and Flask / React code.
 2. Your secondary submission must be a Zip file containing all the code and documentation for your project. This will allow your grader to run your code and interact with the app.
 3. Finally, you need to demo your project. Provide a link in your `README.md` file to a screen recording of you using your app and explaining what you are doing. Demo all the features of your project. The screen recording should be at most 5 minutes long but probably more like 3 minutes long in most cases.
 
