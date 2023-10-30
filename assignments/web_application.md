@@ -89,7 +89,7 @@ else.
 any and all code. I have found Copilot to produce good documentation, and works well
 with a multiple directory/file project. ChatGPT can produce fairly large initial
 prototypes (which Copilot can then modify). In this course directly asking ChatGPT
-to produce exactly what is needed is not cheating and is encouraged.
+to produce exactly what is needed and submitting it is not cheating and is encouraged.
 - Please reach out to the TAs or your instructor if you have spent multiple
 hours on the same bug.
 
@@ -121,5 +121,3 @@ You can do this using exclusively Flask, and you can do this using exclusively R
 
 More generally, if you want to deviate in any way from the above guidelines, that is (probably) fine! Please stay after class
 and let your instructor know what you would like to do. They will help ensure that the modification is appropriate. (Preferably also make a note in your README of which class, and when the discussion happened.)
-
-
