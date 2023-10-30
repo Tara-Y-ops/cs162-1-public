@@ -59,5 +59,3 @@ action, such as sending the class to a breakout.
 - Please commit both python solutions to your PCW repo.
 - Test that they work by running them from the command line.
 - Identify all examples of inheritance and composition in your code.
-
-(Again, you can freely use AI tooling to help you write the argument, as long as you are able to explain and defend it in class.)
