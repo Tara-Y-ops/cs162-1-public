@@ -49,3 +49,8 @@ Be prepared! Here are two helpful articles about how to conduct an interview and
 
 - Babich, N. (2021). [How to Conduct a User Interview That Actually Uncovers Valuable Insights](https://www.shopify.com/partners/blog/user-interview). Shopify.
 - Veal, R. (2022). [How To Write Effective Usability Testing Questions: A Beginner’s Guide](https://careerfoundry.com/en/blog/ux-design/how-to-write-usability-testing-questions/). Career Foundry.
+
+
+## IRB Satement
+**Statement from the IRB for Interview-Based Assignments:** The institutional review board (IRB) at Minerva reviews and monitors research with human subjects at Minerva. The MU IRB has reviewed this assignment and categorized it as “not human subjects research”. This categorization is because the assignment is about informational interviews to understand a specific context (specifically, the product you are testing out and iterating), rather than trying to make generalizable claims about humans. Because the IRB has reviewed this assignment and provided this categorization, students do not need to communicate with the IRB about this assignment or get approval from the IRB. Importantly, students should still think about the experience of the people providing information for this assignment, including avoiding any potential for harm, thinking about #ethicalconsiderations in general, and maintaining a high level of #professionalism. Students should discuss best practices with their instructor, and can also contact the IRB at hsr@minerva.edu. More information about the IRB and human subjects research at Minerva can be found at [irb.minerva.edu](https://irb.minerva.edu/)
+
