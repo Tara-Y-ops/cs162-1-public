@@ -50,7 +50,7 @@ sudo apt install nodejs
 ### 2. React tutorial
 
 This [React tutorial](https://blog.miguelgrinberg.com/post/the-react-mega-tutorial-chapter-1-modern-javascript) introduces
-the React framework. Work through the first 5 chapters.
+the React framework. Work through the first 4 chapters.
 
 The
 
