@@ -52,8 +52,6 @@ sudo apt install nodejs
 This [React tutorial](https://blog.miguelgrinberg.com/post/the-react-mega-tutorial-chapter-1-modern-javascript) introduces
 the React framework. Work through the first 4 chapters.
 
-The
-
 ### 3. Kanban React app
 
 In the previous sessions you designed a simple Kanban board, and
