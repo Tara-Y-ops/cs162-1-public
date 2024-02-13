@@ -70,3 +70,24 @@ need without focusing on how the product would meet the need. Sometimes it
 makes sense to prove that the proposed product will meet the need, and assume
 that the need exists. The best experiments do a bit of both! Discuss with your
 professor if you're unsure of what's appropriate for your idea.
+
+**Ethical Considerations:**
+If you are considering a potentially sensitive topic, please discuss the topic
+with your professor before conducting any sort of research interview.
+
+**Statement from the IRB for Assignments to Practice Research:**
+The institutional review board (IRB) at Minerva reviews and monitors research 
+with human subjects at Minerva. The MU IRB has reviewed this assignment and 
+categorized it as “not human subjects research”. This categorization is 
+because the assignment is about practicing research methodology, rather than 
+trying to make generalizable claims about humans. Notably, this means that 
+the work being done in this assignment would require review and approval by 
+the IRB if it were being done with the goal of making (and perhaps then 
+publicly sharing or publishing) generalizable claims. Importantly, students 
+should still think about the experience of the people providing information 
+for this assignment, including avoiding any potential for harm, thinking about 
+#ethicalconsiderations in general, and maintaining a high level of 
+#professionalism. Students should discuss best practices with their instructor, 
+and can also contact the IRB at hsr@minerva.edu. More information about the 
+IRB and human subjects research at Minerva can be found at 
+https://irb.minerva.edu

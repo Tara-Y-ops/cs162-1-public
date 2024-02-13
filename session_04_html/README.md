@@ -49,7 +49,7 @@ Start a simple design for the Kanban board. It should include
 - Some example tasks in each column
 - a footer
 
-CSS is something that is not a part of this course, so use tooling to help you with the design. For example, you can use [this tool](https://www.figma.com/) to create a design and then export the CSS. Alternatively you can give the html to a chatbot, and ask for some CSS that will appropriately format the page.
+CSS is something that is not a part of this course, so use tooling to help you with the design. For example, you can use [this tool](https://www.figma.com/) to create a design and then export the CSS. Alternatively you can give the html to a chatbot, and ask for some CSS that will appropriately format the page. Once you have finalized your design, please take a screenshot of the website, and come to class with this screenshot ready to be pasted into a document.
 
 ### 3. Web assignment
 
