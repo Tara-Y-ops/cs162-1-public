@@ -79,15 +79,17 @@ does, and when it is called.
 
 Logging is very useful, and a great example of polymorphism in action.
 
-Read up on the different logging handlers here:
+First, read through the following tutorial, so that you
+know how to use the logging library correctly:
+https://realpython.com/python-logging/
+
+Now read up on the different logging handlers here:
 https://docs.python.org/3.5/library/logging.handlers.html#module-logging.handlers
 
-Look at the source code for the logging module here:
+Look at the source code for the logging handlers here:
 https://github.com/python/cpython/blob/3.5/Lib/logging/handlers.py
 
-1. Build up a list of all the classes defined in the logging library, and all
-   the parent classes that it inherits from.
+1. Build up a list of the classes defined in the logging library, and all
+   the parent classes that they inherit from.
 2. Now choose a class that inherits from logging.Handler and list all the
    methods that one can call on that handler.
-3. Find a simple online tutorial on logging in Python and work your way through
-   it.
