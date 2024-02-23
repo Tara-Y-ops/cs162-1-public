@@ -14,9 +14,9 @@ that you will use for your final project.)
 ### 1. React tutorial
 
 Continue working through the [React tutorial](https://blog.miguelgrinberg.com/post/the-react-mega-tutorial-chapter-1-modern-javascript).
-Work through chapters 5–6.
+Work through chapters 5–6. (But feel free to continue if you have the time!)
 
-(But feel free to continue if you have the time!)
+**Note:** You do not need to sign up for an email account as suggested in the tutorial. This is only for the reset password userflow. 
 
 ### 2. Kanban React app
 
