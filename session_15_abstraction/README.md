@@ -1,4 +1,4 @@
-# Session 4: Abstraction
+# Session 15: Abstraction
 
 This class develops the idea that abstraction is the key concept needed for developing large complex software applications.
 
