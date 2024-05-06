@@ -24,10 +24,6 @@ Create SQL code to perform various data queries that the Health and Fitness Trac
 
 Generate sample data and populate the database with relevant records to test your SQL queries. Ensure that the data includes various user profiles, workout sessions, nutrition logs, sleep patterns, and health metrics. Use realistic values to simulate real-world usage scenarios of the application.
 
-### Step 6: Query Optimization (Optional - Advanced)
-
-As an optional challenge, explore ways to optimize the SQL queries you have written. Discuss any performance issues you encountered and propose potential solutions to enhance query efficiency.
-
 ## Submission
 
 For this assignment you may write your SQL code directly in the SQLite dialect,
