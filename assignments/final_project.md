@@ -51,7 +51,7 @@ The demonstration should have a video showing how to use the app and include
 an audio recording where you explain what you are doing as you are doing it.
 This is part of the group project so only make one recording for the group.
 Work together to write a short script and produce the recording.
-The demo video will typically be 10–15 minutes long, and will typically
+The demo video will typically be 8–10 minutes long, and will typically
 highlights:
 
 - creating an account
@@ -60,29 +60,6 @@ highlights:
 - logging out
 - a high level overview of the tech stack
 - how the app is deployed
-
-### Individual Oral interviews
-
-As part of the final project grading process, there will be short oral interviews.
-These interviews will be scheduled during or shortly after the final week,
-and will be conducted on Forum. Each group will be scheduled together. The
-group interview will be an hour long, but you will only be required to
-be present and talk for ±10 minutes.
-The purpose of the interview is to ensure that
-students have a good understanding of the code they wrote, and that they
-understand the tech stack they used. The interview will be conducted in a
-friendly manner, and will be a conversation rather than an interrogation.
-
-Students should come to the interview prepared:
-
-- to share their screen
-- with all relevant PRs open in browser tabs
-- with any other relevant work open in browser tabs
-- to answer specific questions about the code they wrote. The questions will
-  be about the code itself, and not about the project as a whole.
-
-You can expect the professor to have watched the group demo, and browsed
-your final project submission before the interview.
 
 ## Arbitration
 
