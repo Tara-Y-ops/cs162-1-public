@@ -82,7 +82,7 @@ Pay particular attention to primary keys and foreign key constraints.
 
 You can get the tools to write _all_ of the code, but you do need to ensure:
 
-1. The whole approach / idea / shema is sensible.
+1. The whole approach / idea / schema is sensible.
 2. There are no logical errors in the SQL queries.
 3. You can explain every line of generated code.
 
