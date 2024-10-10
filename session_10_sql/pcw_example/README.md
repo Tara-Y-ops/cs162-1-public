@@ -25,5 +25,5 @@ Sales transactions link buyers to specific property listings, enabling accurate 
 The application provides insights into the real estate market, including average sale prices, agent performance, and property trends.
 Users can generate custom reports and visualizations to make data-driven decisions.
 
-## AI Statment:
+## AI Statement:
 I used ChatGPT for data generation, content suggestions, and automation. After receiving AI-generated work, I conducted quality assurance and resolved AI-induced bugs. For example, the last query wasn't producing the expected results by excluding the sold listings so I added another filtration to exclude the sold properties.
