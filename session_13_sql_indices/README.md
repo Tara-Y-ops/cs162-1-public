@@ -108,7 +108,7 @@ the indexes!)
 
 You can get the tools to write _all_ of the code, but you do need to ensure:
 
-1. The whole approach / idea / shema is sensible.
+1. The whole approach / idea / schema is sensible.
 2. There are no logical errors in the SQL queries.
 3. You can explain every line of generated code.
 
@@ -149,7 +149,7 @@ and then they will read the comments. Finally, they will look at the SQL code.
 ### Hints:
 
 1. Chat a lot with your favorite chatbot. They are good at solving this.
-2. Prompt your favorite chatbot to describe the application in more detail before you jump into a SQL schema. Edit the desciption to make it more precise.
+2. Prompt your favorite chatbot to describe the application in more detail before you jump into a SQL schema. Edit the description to make it more precise.
 3. Use the description to generate the schema.
 4. Use the description of the application to also identify the queries that might need to be run.
 5. **Once you have a schema and queries, then you must run everything in a sqlite3 shell to check that it works.**
