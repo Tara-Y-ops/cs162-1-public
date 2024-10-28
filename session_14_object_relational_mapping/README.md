@@ -187,21 +187,21 @@ Use the tutorial above as a guide to the following exercises. After reading the 
 
 ## Rewriting previous exercises
 
-Choose 1 of these 4 SQL design exercises:
+First, choose 1 of these 4 SQL design exercises:
 
 1. Personal Finance Management App
 2. Recipe Recommendation and Meal Planning App
 3. Online Bookstore and Inventory Management
 4. Fitness Class Booking and Attendance Tracking
 
-Choose 1 of these 4 exercises:
+Then, choose 1 of these 4 exercises:
 
 1. Online Learning Management System
 2. Patient Health Record and Medical History Tracker
 3. Car Rental and Fleet Management Platform
 4. E-commerce Customer Support Ticketing System
 
-In particular, you should rewrite the following parts of the exercise:
+For each of your two chosen exercises, rewrite the following parts of the exercise:
 
 1. The `CREATE TABLE` commands should now use SQLAlchemy. The SQLAlchemy
    commands should also create primary key and foreign key constraints where
