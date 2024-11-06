@@ -2,18 +2,18 @@
 Polymorphism is a core concept in programming, particularly in object-oriented programming,
 which lets you use a single interface to interact with different types of objects. In
 simpler terms, it means that a function or a method can process objects differently based
-on their type. For example, imagine a draw() function: it might work with different shapes
+on their type. For example, imagine a `draw()` function: it might work with different shapes
 like circles, squares, and triangles. Each shape class could have its own version of
-draw(), and polymorphism lets you call draw() on any shape object without worrying about
+`draw()`, and polymorphism lets you call `draw()` on any shape object without worrying about
 the specifics—each shape knows how to “draw” itself.
 
-In today's class we will look at several aspects of polymorphism and how it allows a higher level of #abstraction. Here are some of the topics we cover. Work through the topics, and think about how best these topics come together to deepen your understanding of polymorphism.
+In today's class, we will look at several aspects of polymorphism and how it allows a higher level of #abstraction. Here are some of the topics we cover. Work through the topics, and think about how best these topics come together to deepen your understanding of polymorphism.
 
 ### Dunder methods
 Dunder (short for “double underscore”) methods in Python are special methods with names
-that start and end with double underscores, like __init__, __str__, or __add__. They let
-you customize the behavior of built-in operations for your objects. For example, __init__
-is called when you create a new instance of a class, while __str__ defines what should be
+that start and end with double underscores, like `__init__`, `__str__`, or `__add__`. They let
+you customize the behavior of built-in operations for your objects. For example, `__init__`
+is called when you create a new instance of a class, while `__str__` defines what should be
 shown when you print an object. Dunder methods make it possible to integrate your custom
 classes with Python’s syntax and operations, like making two objects addable or comparable,
 just like numbers or strings.
@@ -22,7 +22,7 @@ just like numbers or strings.
 Logging handlers in Python are part of the logging module, which helps you track events during the runtime of a program. Handlers are responsible for determining where your log messages go—such as the console, a file, or even over the network. For example, a FileHandler sends logs to a file, while a StreamHandler outputs them to the console. You can use multiple handlers to send logs to different places simultaneously, and each handler can have its own level and formatting, making logging flexible and highly customizable for different needs.
 
 ### Abstract Base class
-An Abstract Base Class (ABC) in Python is a blueprint for other classes, meant to define a set of methods that subclasses must implement. Think of it as a set of rules or a checklist. If you have an ABC called Vehicle with an abstract method move(), any subclass like Car or Bike must define exactly how they “move.” You can’t create an instance of an ABC directly; it’s designed solely to ensure consistency in how subclasses behave, making your code more organized and reliable.
+An Abstract Base Class (ABC) in Python is a blueprint for other classes, meant to define a set of methods that subclasses must implement. Think of it as a set of rules or a checklist. If you have an ABC called Vehicle with an abstract method `move()`, any subclass like Car or Bike must define exactly how they “move.” You can’t create an instance of an ABC directly; it’s designed solely to ensure consistency in how subclasses behave, making your code more organized and reliable.
 
 ## Questions:
 
