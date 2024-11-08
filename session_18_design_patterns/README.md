@@ -9,12 +9,12 @@ turn all your code into a collection of design patterns!)
 
 These design patterns are also useful for communication. Since a design pattern
 often encompasses several classes together, it can be much more efficient to
-simply say "our simulation uses a template pattern", than describe each class
+simply say, "Our simulation uses a template pattern", than describe each class
 and its relation to the other classes.
 
 ## The Iterator Design Pattern
 
-Many objects in Python are iteratable. This means that they can produce items
+Many objects in Python are iterable. This means that they can produce items
 in some sort of order.
 
 Run the following code in a terminal:
@@ -83,8 +83,7 @@ Don't pay too much attention to the low-level details, instead focus on the
 high-level design of the three classes in that file.
 
 In particular, notice how the `PriorityQueue` and `LifoQueue` have been
-implemented. This should highlight the power of a good design using object-
-oriented techniques.
+implemented. This should highlight the power of a good design using object-oriented techniques.
 
 1. Explain the difference between a normal queue, a priority queue, and a LIFO
    queue. Give a real-world example where one might find each type of queue.
@@ -100,7 +99,7 @@ oriented techniques.
 
 ### 3. Template - unittest
 
-A very useful framework that has been built into the python libraries itself
+A very useful framework that has been built into the Python libraries itself
 is `unittest`. This module builds a simple framework for testing code.
 One does this by writing small examples where one knows the input, as well as
 what the output should be. Creating many such different tests (each test
@@ -115,5 +114,5 @@ focuses on the automated testing and deployment of a system.
 1. Using AI tools, implement your own unit testing framework **that uses the
    template design pattern.**
 2. Using your code from (1), write several simple tests for the `ClockIterator` class.
-3. Make sure the code runs, and the tests pass!
+3. Make sure the code runs and the tests pass!
 4. Bring your code to class and be prepared to paste it into breakout notes.
