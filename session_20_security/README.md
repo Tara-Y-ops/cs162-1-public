@@ -143,15 +143,11 @@ Now do the following:
    SQL injection attack which will list all the tables. Now write an attack which
    will list all columns within a given table.
 
-### (Optional) Try an SQL Injection Hack
+### (Optional) Learn more aout SQL injections and other attacks:
 
-It's time to give SQL Injection a shot using the `'' OR ''=''` SQL trick (which always returns True).
-Here's a hack to try at https://sqlzoo.net/hack/ to see if you can successfully gain access to a user's account.
-
-1. Log in to the forum as "Jake" by passing "xxx" into the username and an SQL injection into the password.
-2. (Optional) Acquire a user's password and then log into the main forum. Post something there as the user.
-
-Walk through each of the tutorials to try to gain access to a user's account, then post something on the forum if you are able to!
+Visit https://hacksplaining.com/lessons, and work your way through some of their lessons.
+There are a wide range of topics. Recommended ones include: Cross-Site Scripting, Cross-Site 
+Request Forgeries, Command Executio, Unenrypted Communication, and Clickjacking.
 
 ### 2. Secure the user passwords
 
