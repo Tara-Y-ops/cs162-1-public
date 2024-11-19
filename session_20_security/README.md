@@ -143,11 +143,11 @@ Now do the following:
    SQL injection attack which will list all the tables. Now write an attack which
    will list all columns within a given table.
 
-### (Optional) Learn more aout SQL injections and other attacks:
+### (Optional) Learn more about SQL injections and other attacks:
 
 Visit https://hacksplaining.com/lessons, and work your way through some of their lessons.
 There are a wide range of topics. Recommended ones include: Cross-Site Scripting, Cross-Site 
-Request Forgeries, Command Executio, Unenrypted Communication, and Clickjacking.
+Request Forgeries, Command Execution, Unencrypted Communication, and Clickjacking.
 
 ### 2. Secure the user passwords
 
