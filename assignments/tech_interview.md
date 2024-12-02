@@ -147,3 +147,5 @@ Explain why this query might not use the index and suggest a way to rewrite it t
 
 1. **Can I run given code?** In some cases, yes, and in some cases, no. It will be made clear to
   you if you can or not
+2. **Am I allowed to use Google or another search engine?** Please don't. Talk to your professor 
+  about your thoughts, and they will help guide where possible.
