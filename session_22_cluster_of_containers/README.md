@@ -19,7 +19,8 @@ _For this course there is no need to run the parts of the tutorial which require
 
 **Reminder: On Windows**
 
-Docker Desktop for Windows requires Hyper-V, which is only supported for 64-bit Windows 10 Pro, Enterprise or Education. Windows 10 Home users, as well as users of 32-bit versions and older versions of Windows have to resort to a legacy solution, and use the outdated "Docker Toolbox". See [this link](https://docs.docker.com/toolbox/toolbox_install_windows/).
+Docker Desktop for Windows requires Hyper-V, which is only supported for 64-bit Windows 10 Pro, Enterprise or Education. Windows 10 Home users, as well as 
+users of 32-bit versions and older versions of Windows have to resort to a legacy solution, and use the outdated "Docker Toolbox". See [this link](https://docs.bitnami.com/containers/how-to/install-docker-in-windows/).
 
 ### 2. Build and tag the image
 
@@ -224,6 +225,6 @@ WARNING: This is a development server. Do not use it in a production deployment.
 Find out what a WSGI server is, and why it is recommended that we use one in
 production. Now go ahead and change things so that we are using a WSGI server.
 
-The following [page](https://smirnov-am.github.io/running-flask-in-production-with-docker/) is useful!
+The following [page](https://labex.io/tutorials/docker-how-to-run-flask-app-in-production-mode-in-docker-415824) is useful!
 
 **Please commit your work to your PCW repo and push it to github before class!**
