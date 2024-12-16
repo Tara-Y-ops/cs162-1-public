@@ -1,24 +1,40 @@
 # CS162 Tech Interview
 
-In week 15 we are scheduling tech interviews with all students.
-Each tech interview will be an oral, one-on-one with your professor.
-In total this interview will be 30 minutes, however, time has been
-allocated for both an initial getting ready / setup period, and there will be
-a short period after the interview where comments and grades will be recorded.
-In total this means the interview will have about 20 minutes of content.
+In Week 15, we will schedule tech interviews with all students.
+Each tech interview is in person, one-on-one with your professor.
+The interview is 30 minutes in duration, however, some of that time is
+allocated for an initial getting ready / setup period, and
+a short post-interview period where comments and grades are recorded.
+This means the interview itself contains about 20 minutes of content.
 
 One way to think about this interview is that you are coming to
 answer 4 prep assessment polls in person.
-The necessity of this interview has been raised by previous classes.
-Several students have mentioned independently that they had worked through
-all the modules separately, but without having something to make them look
-at previous modules, they had not integrated everything into a coherent whole.
+The purpose of the interview is to help you integrate the course content into a coherent whole.
+You should review everything from CS162 and be ready to answer questions on any topic from the course.
 
-During the interview no AI tools are allowed. Please don't search the internet
-while trying to solve the problem. Instead, talk to your professor, and let
+During the interview **no AI tools are allowed**. Please **don't search the Internet**
+while trying to solve a problem. Instead, talk to your professor, and let
 them know what you are thinking. Where possible we will lightly guide you to
-an answer, eg. "hmm, no I don't think that this is an issue with the imports
-or with a version dependency, but maybe it has something to do with syntax".
+an answer, e.g., "Hmm, no I don't think that this is an issue with the imports
+or with a version dependency, but maybe it has something to do with syntax."
+
+## Grading
+
+Each question should take about 5 minutes to answer.
+Interviewers will give help as needed to help you answer 4 questions in the 20 minutes of interview time.
+Your scores will depend on the depth of your answers and the amount of help you need.
+
+### Scoring Rubric
+
+You will get 1 score for each interview question.
+
+* ⑤ Stupendous: After answering all 4 interview questions correctly within the available time, one of the questions from the _Really Tough Questions_ category was answered correctly, in detail, and with a clear explanation.
+* ④ Excellent: The question was answered correctly, in detail, and with a clear explanation, including any follow-up questions asked by the interviewer.
+* ③ On Target: The question was answered correctly, including any follow-up questions asked by the interviewer. To distinguish this score from a ④, one or more of the following was missing: correct answers but no or sparse explanation, or a follow-up question was answered incorrectly, or questions were answered correctly but required a hint/support from the interviewer.
+* ② Revision Needed: The question was answered somewhat correctly. One or more parts of the follow-up questions were answered incorrectly, or explanations were mostly incorrect, or extensive hints/support were needed to get to the correct answers/explanations.
+* ① Not Assessable: Despite support/hints from the interviewer, not enough information was provided in the answer to determine whether there is an understanding of the question/topic.
+
+**Important note on clarifying questions:** You are encouraged to ask clarifying questions about the interview questions. Make sure the question is clear to you and then provide an answer. **Asking clarifying questions will not lead to any score penalty/reduction.** Getting hints about the answer to the question might.
 
 ## Logistics
 
