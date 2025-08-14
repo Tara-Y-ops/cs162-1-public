@@ -10,7 +10,6 @@ Remember that you are encouraged to help each other as well!
 - Slack channel #cs162_software
 - TA office hours (coming soon)
 - Ask questions after class (for up to 15 minutes)
-- Prof. Sterne's bookable 15-minute appointments, Tuesdays/Fridays 11:00–12:00 UTC. ([Book here](bit.ly/SterneOHFall2023))
 
 ## Miscellaneous tips
  - [Your missing semester](https://missing.csail.mit.edu/):
