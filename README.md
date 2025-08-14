@@ -4,7 +4,7 @@ Students are free to suggest modifications to this code by cloning, modifying an
 
 For more detailed information about the course, please read [Conquering CS162](https://docs.google.com/document/d/1iZ1lkEGV5DRKkWzKAt-daq7g7Yl40SojUbarSUBCofU/edit?usp=sharing)
 
-## Fall 2023 support channels
+## Fall 2025 support channels
 Remember that you are encouraged to help each other as well! 
 
 - Slack channel #cs162_software
