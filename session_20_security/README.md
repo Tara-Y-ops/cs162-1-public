@@ -146,7 +146,7 @@ Now do the following:
 ### (Optional) Learn more about SQL injections and other attacks:
 
 Visit https://hacksplaining.com/lessons, and work your way through some of their lessons.
-There are a wide range of topics. Recommended ones include: Cross-Site Scripting, Cross-Site 
+There are a wide range of topics. Recommended ones include: Cross-Site Scripting, Cross-Site
 Request Forgeries, Command Execution, Unencrypted Communication, and Clickjacking.
 
 ### 2. Secure the user passwords
@@ -196,5 +196,20 @@ $ sudo python3 runserver.py
 
 In production the ssl security layer is usually handled separately by a reverse
 proxy server like nginx or Apache.
+
+## Loom Video Submission
+
+In addition to committing your code, you are required to record a short (3-5 minute) Loom video to explain your work. This is a key part of the assessment for this graded Pre-Class Work.
+
+Your video should be structured around three key questions:
+
+1.  **What did you do?** (Briefly demonstrate your SQL injection attack and walk through your secured password implementation).
+2.  **What did you learn?** (Explain a key concept, for example: how does password hashing and salting protect user data even if the database is compromised?)
+3.  **Why is this important?** (Explain why storing passwords in plain text is a critical security vulnerability in any real-world application).
+
+Please be specific and connect your explanation directly to the code you wrote for this session. Post the link to your Loom video in the "Any questions?" workbook on the Forum for this session.
+
+
+> ⚠️  Post the link to your Loom video in the "Any questions?" workbook on the Forum for this session.
 
 **Please commit your work to your PCW repo and push it to github before class!**

@@ -29,7 +29,23 @@ The goal is to see which paradigm is easier to extend, and build a short argumen
 
 Build an argument on which paradigm is easier to extend, and why.
 
-## Submission:
+
+## Loom Video Submission
+
+In addition to committing your four Blackjack implementations, you are required to record a short (3-5 minute) Loom video to explain your argument. This is a key part of the assessment for this graded Pre-Class Work.
+
+Your video should be structured around three key questions:
+
+1. **What did you do?** (Briefly show the code changes required to add a new PRNG in both the functional and class-based versions).
+2. **What did you learn?** (Explain your final conclusion: which paradigm—functional or object-oriented—was easier to extend, and why?)
+3. **Why is this important?** (Explain how this exercise demonstrates the power of #abstraction in building maintainable, large-scale software).
+
+Please be specific and refer directly to lines of code in your implementations as evidence for your argument, just as you did in your `README.md`. Post the link to your Loom video in the "Any questions?" workbook on the Forum for this session.
+
+> ⚠️  Post the link to your Loom video in the "Any questions?" workbook on the Forum for this session.
+
+
+## Submission
 
 - Please commit all 4 versions to your PCW repo.
 - Test that they work by running them from the command line. Do they handle ace values correctly? Are there any bugs?
