@@ -74,4 +74,18 @@ Spend 10 minutes clicking around on the following site:
 https://github.com/humiaozuzu/awesome-flask
 Find an interesting Flask library and tell someone about it!
 
+## Loom Video Submission
+
+In addition to completing the Flask packages tutorial and building your Kanban board, you are required to record a short (3-5 minute) Loom video to demonstrate your understanding of advanced Flask concepts. This is a key part of the assessment for this graded Pre-Class Work.
+
+Your video should be structured around three key questions:
+
+1. **What did you do?** (Show your Flask-login/SQLAlchemy app running, demonstrate your Kanban board functionality, and walk through the key code structure you built).
+2. **What did you learn?** (Explain your understanding of Flask packages, how they extend Flask's capabilities, and how they compare to the basic Flask app from the previous session).
+3. **Why is this important?** (Explain how Flask packages and modular design demonstrate the power of #abstraction and #composition in building scalable, maintainable web applications, and why understanding these patterns is crucial for professional development).
+
+Please be specific and refer directly to your code implementations. Show your applications running and demonstrate key features like user authentication, database operations, and task management. Highlight the differences between your basic Flask app and the more complex applications you built. Post the link to your Loom video in the "Any questions?" workbook on the Forum for this session.
+
+> ⚠️ Post the link to your Loom video in the "Any questions?" workbook on the Forum for this session.
+
 **Please commit your work to your PCW repo and push it to github before class!**
