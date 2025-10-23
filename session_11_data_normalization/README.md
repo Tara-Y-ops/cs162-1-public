@@ -47,7 +47,7 @@ There are several steps to this process:
 4. Write SQL queries to answer the questions.
 5. Generate a diagram for each schema. Bring this diagram to class to assist you in discussing your design.
 
-### Expectations:
+### Expectations
 
 1. A solution will probably need 4-8 tables in total.
 2. Each table will need 3-20 rows of mock data. (This will depend on the app, and the questions you want to ask of it.)
@@ -58,7 +58,21 @@ There are several steps to this process:
 5. Generating this shouldn't take longer than 30 minutes. If you are spending longer than this, then you are probably overthinking it. (Or you are trying to generate a very complex app.) In total, you should spend about 3 hours on class prep - including readings, generating, debugging, and understanding the code. Expect to spend more
    time debugging and understanding the code than generating it.
 
-### Submission:
+## Loom Video Submission
+
+In addition to committing your SQL code and diagrams, you are required to record a short (3-5 minute) Loom video to explain your work. This is a key part of the assessment for this graded Pre-Class Work.
+
+Your video should be structured around three key questions:
+
+1. **What did you do?** (Briefly walk through your ER diagram and one of your SQL queries).
+2. **What did you learn?** (Explain a key concept, for example: what Normal Form did you choose for your schema, and why was it appropriate for this application?)
+3. **Why is this important?** (Explain how data normalization helps prevent data anomalies and improves the long-term maintainability of an application).
+
+Please be specific and connect your explanation directly to the schemas and queries you designed.
+
+> ⚠️  Post the link to your Loom video in the "Any questions?" workbook on the Forum for this session.
+
+## Submission
 
 Be sure to commit your SQL code to the PCW repo before you come to class.
 Please also add short explanations of SQL code to give more context. You can
@@ -68,7 +82,7 @@ files to the repo to give broader context. Please include the ER diagram for eac
 When TAs are reviewing your code, they will start by looking for the db schema diagram
 and then they will read the comments. Finally, they will look at the SQL code.
 
-### Hints:
+### Hints
 
 1. Chat a lot with your favorite chatbot. They are good at solving this.
 2. Prompt your favorite chatbot to describe the application in more detail before you jump into a SQL schema. Edit the desciption to make it more precise.
