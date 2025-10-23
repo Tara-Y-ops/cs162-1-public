@@ -82,6 +82,21 @@ later in the course.
 9. Lots of modern servers normally return data in the JSON format. What is JSON and why should we use it?
 10. What is the default host and port in Flask? How can you change the host and port?
 
+## Loom Video Submission
+
+In addition to completing the Flask tutorial and answering the questions above, you are required to record a short (3-5 minute) Loom video to demonstrate your understanding of Flask concepts. This is a key part of the assessment for this graded Pre-Class Work.
+
+Your video should be structured around three key questions:
+
+1. **What did you do?** (Walk through your Flask tutorial implementation, showing key files like `app.py`, templates, and the application structure you built).
+2. **What did you learn?** (Explain your understanding of Flask concepts like routes, templates, decorators, and how they work together to create a web application).
+3. **Why is this important?** (Explain how Flask's microframework approach demonstrates the power of #abstraction in building maintainable, scalable web applications, and why understanding web frameworks is crucial for modern development).
+
+Please be specific and refer directly to your code implementations and the concepts you've learned. Show your Flask app running and demonstrate key features like routing, template rendering, and form handling. Post the link to your Loom video in the "Any questions?" workbook on the Forum for this session.
+
+> ⚠️  Post the link to your Loom video in the "Any questions?" workbook on the Forum for this session.
+
+## Submission
 Commit your answers to a README.md file in the repo. They don't have to be extensive
 written answers, just enough to prompt you into giving a complete verbal answer
 if you are called on.
