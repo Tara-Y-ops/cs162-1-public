@@ -219,6 +219,20 @@ You should use AI tools to write as much of the code for you as possible.
 You should fix any mistakes that the AI tools make, and you should also
 write any code that the AI tools cannot write for you.
 
+## Loom Video Submission
+
+In addition to committing your SQLAlchemy implementations, you are required to record a short (3-5 minute) Loom video to explain the benefits of using an ORM. This is a key part of the assessment for this graded Pre-Class Work.
+
+Your video should be structured around three key questions:
+
+1. **What did you do?** (Briefly show your SQLAlchemy implementations for CREATE TABLE, INSERT, and SELECT operations, and compare them side-by-side with the equivalent SQLite3 code).
+2. **What did you learn?** (Explain the key differences between using SQLAlchemy and SQLite3 directly. What are the advantages of the ORM approach? How does SQLAlchemy provide abstraction over raw SQL?)
+3. **Why is this important?** (Explain how using an ORM like SQLAlchemy enables database portability and makes it easier to switch between different databases in different environments (e.g., SQLite for testing, Postgres for production). How does this abstraction layer help in building maintainable, scalable applications?)
+
+Please be specific and refer directly to lines of code in your implementations as evidence for your argument. Post the link to your Loom video in the "Any questions?" workbook on the Forum for this session.
+
+> ⚠️ Post the link to your Loom video in the "Any questions?" workbook on the Forum for this session.
+
 ### Submission
 
 Be sure to commit your Python code to the PCW repo before you come to class.
