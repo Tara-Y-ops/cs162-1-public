@@ -116,3 +116,17 @@ focuses on the automated testing and deployment of a system.
 2. Using your code from (1), write several simple tests for the `ClockIterator` class.
 3. Make sure the code runs and the tests pass!
 4. Bring your code to class and be prepared to paste it into breakout notes.
+
+## Loom Video Submission
+
+In addition to committing your design pattern implementations, you are required to record a short (3-5 minute) Loom video to explain how design patterns help solve common software problems. This is a key part of the assessment for this graded Pre-Class Work.
+
+Your video should be structured around three key questions:
+
+1. **What did you do?** (Briefly show your `ClockIterator` implementation and your unit testing framework that uses the template design pattern. Show how the template pattern is used in your testing framework, similar to how it's used in Python's `queue.py`).
+2. **What did you learn?** (Explain the Iterator and Template design patterns. How does the Iterator pattern provide a consistent interface for accessing elements? How does the Template pattern enable code reuse through inheritance? Use examples from your code and from Python's `queue.py`).
+3. **Why is this important?** (Explain how design patterns help developers communicate architectural solutions and build well-designed software systems without needing years of experience. How do patterns like Iterator and Template promote maintainability and extensibility in code?)
+
+Please be specific and refer directly to lines of code in your implementations as evidence for your argument. Post the link to your Loom video in the "Any questions?" workbook on the Forum for this session.
+
+> ⚠️ Post the link to your Loom video in the "Any questions?" workbook on the Forum for this session.
