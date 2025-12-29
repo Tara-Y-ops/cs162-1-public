@@ -19,4 +19,4 @@ This can be a really short submission. The typical check-in will have about 200 
 ## Grading
 
 - These check-in assignments are not graded. The purpose of these assignments is to ensure that all teams are making progress throughout the semester. 
-- Submitting these assignments late will use up your extensions which would be silly for an assignment that should take no more than 20 minutes.
+- Not submitting the checkin will incure an extra 0 grade for #professionalism in the final project. It takes only 20 minutes to create this document.
