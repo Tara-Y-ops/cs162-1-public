@@ -27,11 +27,12 @@ to hide and show the sub-items of any item.
 1. Your primary submission must be a Zip file containing all the
 code and documentation for your project. This will allow your grader
 to run your code and interact with the app.
-2. Finally, you need to demo your project. Provide a link in your
+2. You need to demo your project. Provide a link in your
 `README.md` file to a screen recording of you using your app and
 explaining what you are doing. Demo all the features of your project.
  The screen recording should be at most 5 minutes long but probably
  more like 3 minutes long in most cases.
+3. You need to provide a schema illustrating how different parts of the application are connected.
 
 ## Installation
 
@@ -70,6 +71,7 @@ npm start
 
 - Write a clear README to give an overview of your project, its
 features, and where the different parts of the code are located.
+- Focus on how the tool is built, and not what is being built.
 - Write detailed code comments. The code comments should explain
 the intent of the different parts of your code. (Or get a tool
 which comments your code for you!)
@@ -95,17 +97,18 @@ hours on the same bug.
 
 ## MVP Requirements
 
-1. The app should have multiple users. Each user should only see their own tasks.
-2. Users should not be able to modify any other user's tasks.
-3. Forgot password functionality is *not* required.
-4. Users should be able to mark tasks as complete. (This can either hide the
+1. The app needs to be standalone and only depend on the installation (no third party services are allowed.)
+2. The app should have multiple users. Each user should only see their own tasks.
+3. Users should not be able to modify any other user's tasks.
+4. Forgot password functionality is *not* required.
+5. Users should be able to mark tasks as complete. (This can either hide the
 task, or delete it entirely.)
-5. Users should be able to collapse (or expand) a task. This means that all
+6. Users should be able to collapse (or expand) a task. This means that all
 subtasks are hidden from (or shown to) the user.
-6. Users should be able to move a top level task to a different list. (No other
+7. Users should be able to move a top level task to a different list. (No other
 permutation is required, for example moving a sub-sub-task to a sub-task is too
 complicated for an MVP.)
-7. Your data should be saved somewhere durable, but the exact schema/approach
+8. Your data should be saved somewhere durable, but the exact schema/approach
 is not important for this assignment. Sqlalchemy is recommended, but Firebase,
 MongoDB etc are also all fine choices too.
 
@@ -117,7 +120,7 @@ MongoDB etc are also all fine choices too.
 
 ## Modifications
 
-You can do this using exclusively Flask, and you can do this using exclusively React. But you will probably have a better product if you use a bit of both. There are cases where you might want to be strategic, for example, you might want to focus your efforts exclusively on the backend for this project, and for the final project. If you want to focus on one particular aspect, then please let your instructor know.
+You can do this using exclusively Flask, and you can do this using exclusively React. But you will probably have a better product if you use a bit of both. There are cases where you might want to be strategic, for example, you might want to focus your efforts exclusively on the backend for this project, and for the final project. 
 
 More generally, if you want to deviate in any way from the above guidelines, that is (probably) fine! Please stay after class
 and let your instructor know what you would like to do. They will help ensure that the modification is appropriate. (Preferably also make a note in your README of which class, and when the discussion happened.)
