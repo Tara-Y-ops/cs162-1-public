@@ -9,7 +9,7 @@ propose and verify an idea without writing code. Your suggested project needs
 to satisfy the following constraints:
 
 - The project needs to be achievable: can 5–7 programmers working part-time
-  build it in 15 weeks?
+  build it in 13 weeks?
 - The project needs to solve a concrete need, and this need has been validated
   through a short experiment that you carried out.
 - The project must be solvable using code. Ideally, the code will be in Python
