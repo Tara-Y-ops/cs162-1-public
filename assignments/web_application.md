@@ -98,19 +98,20 @@ hours on the same bug.
 ## MVP Requirements
 
 1. The app needs to be standalone and only depend on the installation (no third party services are allowed.)
-2. The app should have multiple users. Each user should only see their own tasks.
-3. Users should not be able to modify any other user's tasks.
-4. Forgot password functionality is *not* required.
-5. Users should be able to mark tasks as complete. (This can either hide the
+The app should run locally without internet connection.
+3. The app should have multiple users. Each user should only see their own tasks.
+4. Users should not be able to modify any other user's tasks.
+5. Forgot password functionality is *not* required.
+6. Users should be able to mark tasks as complete. (This can either hide the
 task, or delete it entirely.)
-6. Users should be able to collapse (or expand) a task. This means that all
+7. Users should be able to collapse (or expand) a task. This means that all
 subtasks are hidden from (or shown to) the user.
-7. Users should be able to move a top level task to a different list. (No other
+8. Users should be able to move a top level task to a different list. (No other
 permutation is required, for example moving a sub-sub-task to a sub-task is too
 complicated for an MVP.)
-8. Your data should be saved somewhere durable, but the exact schema/approach
-is not important for this assignment. Sqlalchemy is recommended, but Firebase,
-MongoDB etc are also all fine choices too.
+9. Your data should be saved somewhere durable, but the exact schema/approach
+is not important for this assignment. Sqlalchemy is recommended, but oher choices
+are also all fine.
 
 ## Extensions
 
