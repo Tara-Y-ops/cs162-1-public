@@ -30,7 +30,8 @@ try to finish the project before week 15 and free up time for other courses.
 ## Grading
 
 The whole project is managed from a GitHub repo, and this allows the tracking
-of individual contributions to the project.
+of individual contributions to the project. You are welcome to use other tools 
+for internal project management, but only work in GitHub will be graded.
 A significant portion of your grade (25%–40%) depends on whether or
 not there is successful collaboration within the project which leads to a useful
 product. So if there are issues that affect the whole project, but no one wants
@@ -40,7 +41,27 @@ It is possible for a student to specialize in something which does not produce
 lots of code (for example design work). In this case, the student must track
 their own progress, and be prepared to demonstrate the work that they have done.
 Instead of providing links to the code they wrote, such a student would provide
-links to the mockups they made, for example.
+links to the mockups they made, for example. But this should also be done via GitHub.
+
+As a group you can benefit from setting clear rules of collaboration in GitHub.
+This could involve following a specific pattern for PR merging (e.g. gitflow), 
+having the same format of description in all PRs, adding automatic checks.
+
+## Deliverables 
+
+### MVPs
+
+During the course of the project you have to provide at last three MVPs, where the
+last one should be the final version. Between each version the changes should be based
+on the results of the individual LBA project, so it is benefitial for the group to 
+coordinate who and what is being done for the LBA project. Each MVP should be tagged in
+GitHub. 
+
+The  development of the MVPs should be gradual from the start of the project until the deadline.
+If you make 3 MVPs in the last week before the deadline you will most likely face a substantial grade
+penalty regrdless of the quality of work. The distributon of commits and code should be as uniform
+as possible for the GitHub.
+
 
 ### Group Demo
 
@@ -49,9 +70,10 @@ This demonstration should take the form of a screen recording using
 [Loom](https://loom.com/) or a similar tool.
 The demonstration should have a video showing how to use the app and include
 an audio recording where you explain what you are doing as you are doing it.
-This is part of the group project so only make one recording for the group.
+This is part of the group project so only make one recording for the group, but all 
+group memebers must present a portion of the document.
 Work together to write a short script and produce the recording.
-The demo video will typically be 8–10 minutes long, and will typically
+The demo video will typically be 10–12 minutes long, and will typically
 highlights:
 
 - creating an account
@@ -60,6 +82,9 @@ highlights:
 - logging out
 - a high level overview of the tech stack
 - how the app is deployed
+
+About 3-5 minutes of the video should show the progression of the MVPs and explain
+the reason for any changes (pivots).
 
 ## Arbitration
 
@@ -87,6 +112,13 @@ Submit a PDF containing two sections:
    actions that can be taken to improve the code/work.
    Your comments must have been addressed by the author either by refuting them
    (and not making any changes) or incorporating the feedback into their work.
+   
+3. Description of roles: Your report should include a short descirption of the roles for everyone in the team. The description
+   may be the same across the team, but it is expected that they match the work done. The roles should be
+   equaly divided (5 FE and 1 BE is not a good division of work).
+   
+4. Architetre diagram: You report should have a non-shared architecture diagram in which you should explain the #separationofconcers LO
+   and clearly point out which part of your application provides which #abstraction.
 
 A PR is meaningful if it:
 
