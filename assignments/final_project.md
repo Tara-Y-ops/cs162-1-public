@@ -129,6 +129,21 @@ A PR is meaningful if it:
 - has been reviewed and approved by a team member
 - has been successfully merged into the master branch
 
+## Things to watch out for
+
+1. **Deploymeny**: there are no expectation of use of any technology, but you can also not make any assumptions apart
+   assuming that the code should run on a modern architecture "machine" running a common OS (Linux, Windows, OSX, families).
+   It is in your interest to make sure the deployment is done in a simplest/smoothest way for the person who deploys.
+   
+2. **AI APIs**: if your application depends on a LLM access, you need to make sure the API (web or not) can be accessed without 
+   specific API keys a deployer may need to use. This means that you can build it using your own keys, test it and play around with it;    but that when deployed the app should have a fallback mechanism either to an openely acceesable remote API or use a (smaller) in-       memory llm.
+   
+3. **Other API keys**: your solution should provide all API keys necessary to run the app -- there should be no need to register to 3rd    party services to run the app. You should provide these -- but be very mindful on how you do this, and whether there could be abuse     or cost incured with sharing these publicly. 
+
+4. **Automatic reviews**: all reviewees and review comments on your PRs should be treated the same -- addressed and resolved --         regardless whether they are human or machine generated.  
+
+5. **Check-ins**: project check-ins are not graded, but the comments left there should be taken seriously, and failing to act on them will incure a lower grade on the final project. Check-ins are also not *milestones*, and not use them in order to "push" some work to show progress just for the sake of showing progress. Your development should be continious. 
+
 ## FAQ
 
 1. _I specialized in a non-coding role, what do I submit?_
