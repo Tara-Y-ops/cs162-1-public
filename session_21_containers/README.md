@@ -19,7 +19,7 @@ Docker Desktop for Windows requires Hyper-V, which is only supported for 64-bit 
 
 ### 2. Do the tutorial
 
-First, work through the tutorial on docker. For this session focus on
+First, work through the tutorial on [docker](https://docs.docker.com/get-started/). For this session focus on
 parts 1–4 (Overview, Containerize an application, Update the application, Share the application).
 
 ### 3. Build the dockerfile:
